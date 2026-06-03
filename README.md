@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # doob Landing Pages
 
 React and Tailwind CSS demo website inspired by sports venue discovery and booking platforms.
@@ -32,3 +33,7 @@ npm run build
 ```
 
 Use `npm run dev:force` when Vite reports `504 (Outdated Optimize Dep)` after changing config or restarting the dev server.
+=======
+# doob-demoo
+Testing
+>>>>>>> 5368730cb9715080befb9cf62f4b186f1f957e0f
