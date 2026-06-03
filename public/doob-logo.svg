@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 300" role="img" aria-label="doob sports logo">
+  <defs>
+    <linearGradient id="green-left" x1="0" x2="1">
+      <stop offset="0" stop-color="#26861d"/>
+      <stop offset="1" stop-color="#35b52a"/>
+    </linearGradient>
+    <linearGradient id="green-right" x1="0" x2="1">
+      <stop offset="0" stop-color="#35b52a"/>
+      <stop offset="1" stop-color="#25861e"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" x2="1">
+      <stop offset="0" stop-color="#0a84c2"/>
+      <stop offset="1" stop-color="#08a1d7"/>
+    </linearGradient>
+    <radialGradient id="football" cx=".38" cy=".3" r=".7">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".58" stop-color="#f2f2f2"/>
+      <stop offset="1" stop-color="#9c9c9c"/>
+    </radialGradient>
+    <radialGradient id="basketball" cx=".35" cy=".25" r=".75">
+      <stop offset="0" stop-color="#ffd587"/>
+      <stop offset=".6" stop-color="#e88431"/>
+      <stop offset="1" stop-color="#9d3f20"/>
+    </radialGradient>
+    <radialGradient id="tennis" cx=".35" cy=".25" r=".76">
+      <stop offset="0" stop-color="#eaff9a"/>
+      <stop offset=".68" stop-color="#9ace2f"/>
+      <stop offset="1" stop-color="#668f21"/>
+    </radialGradient>
+    <radialGradient id="volleyball" cx=".35" cy=".25" r=".76">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".42" stop-color="#e8f7ff"/>
+      <stop offset="1" stop-color="#0899d5"/>
+    </radialGradient>
+  </defs>
+
+  <path d="M156 88c49 0 89 40 89 89v113H156C74 290 8 256 8 177S74 88 156 88Z" fill="url(#green-left)"/>
+  <rect x="222" y="14" width="55" height="276" rx="27" fill="#35b52a"/>
+  <circle cx="156" cy="177" r="58" fill="url(#football)"/>
+  <path d="M118 141l29-16 34 16 11 37-25 30h-39l-24-30 14-37Z" fill="none" stroke="#222" stroke-width="6" opacity=".72"/>
+  <path d="M118 141l-18-18M181 141l24-18M104 178l-29 11M192 178l31 12M128 208l-12 28M167 208l13 28" stroke="#222" stroke-width="6" opacity=".72"/>
+
+  <path d="M396 88c82 0 148 56 148 145v57H396c-82 0-148-34-148-113s66-89 148-89Z" fill="url(#blue)" transform="translate(26 0)"/>
+  <circle cx="422" cy="177" r="58" fill="url(#basketball)"/>
+  <path d="M367 176h110M422 120c22 32 22 78 0 112M387 132c26 30 63 30 89 0M386 219c27-29 66-29 93 0" fill="none" stroke="#5a301e" stroke-width="7" opacity=".72"/>
+
+  <path d="M655 88c82 0 148 56 148 145v57H655c-82 0-148-34-148-113s66-89 148-89Z" fill="url(#blue)" transform="translate(8 0)"/>
+  <circle cx="663" cy="177" r="58" fill="url(#tennis)"/>
+  <path d="M612 163c34 20 80 20 115-5M612 199c34-19 80-18 114 5" fill="none" stroke="#eef4df" stroke-width="10" opacity=".9"/>
+
+  <rect x="735" y="14" width="55" height="276" rx="27" fill="#35b52a"/>
+  <path d="M846 88c82 0 148 56 148 145v57H846c-82 0-148-34-148-113s66-89 148-89Z" fill="url(#green-right)" transform="translate(-64 0)"/>
+  <circle cx="842" cy="177" r="58" fill="url(#volleyball)"/>
+  <path d="M803 134c33 3 59 18 78 45M789 170c37 8 71 25 101 52M831 122c-8 45-3 87 14 127" fill="none" stroke="#08a1d7" stroke-width="12" opacity=".84"/>
+</svg>

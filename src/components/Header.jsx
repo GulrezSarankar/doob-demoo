@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { MapPin, Menu, Search, Sparkles, X } from 'lucide-react';
+import { MapPin, Menu, Search, X } from 'lucide-react';
 import { NavLink } from 'react-router-dom';
 
 const navItems = [
@@ -17,16 +17,13 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-black/5 glass-nav">
       <div className="app-shell flex h-16 items-center gap-3 sm:h-20 sm:gap-4">
-        <NavLink to="/" className="flex min-w-fit items-center gap-2" aria-label="doob home">
-          <span className="grid h-9 w-9 place-items-center rounded-lg bg-ink text-lime sm:h-10 sm:w-10">
-            <Sparkles size={18} />
-          </span>
-          <span className="text-lg font-extrabold tracking-normal sm:text-xl">doob</span>
+        <NavLink to="/" className="flex min-w-fit items-center" aria-label="doob home">
+          <img src="/doob-logo.svg" alt="doob" className="h-9 w-auto sm:h-11" />
         </NavLink>
 
         <button className="hidden h-10 items-center gap-2 rounded-lg border border-black/10 bg-white px-3 text-sm font-semibold text-ink shadow-sm md:flex">
           <MapPin size={17} />
-          Kuwait
+          Kuwait City
         </button>
 
         <nav className="hide-scrollbar hidden flex-1 items-center justify-center gap-1 overflow-x-auto lg:flex">
@@ -64,7 +61,7 @@ export default function Header() {
           <div className="app-shell grid max-h-[calc(100vh-64px)] gap-2 overflow-y-auto py-4">
             <button className="flex h-11 items-center gap-2 rounded-lg bg-field px-3 text-sm font-semibold text-ink">
               <MapPin size={17} />
-              Gurugram
+              Kuwait City
             </button>
             {navItems.map((item) => (
               <NavLink

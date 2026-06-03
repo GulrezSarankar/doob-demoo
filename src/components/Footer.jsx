@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className="mt-20 border-t border-black/10 bg-ink text-white">
       <div className="app-shell grid gap-10 py-12 lg:grid-cols-[1.1fr_0.8fr_0.8fr]">
         <div>
-          <h2 className="text-2xl font-extrabold">doob</h2>
+          <img src="/doob-logo.svg" alt="doob" className="h-12 w-auto rounded bg-white px-2 py-1" />
           <p className="mt-3 max-w-md text-sm leading-6 text-white/68">
             Demo marketplace landing pages for sports venue discovery, bookings, events, and ground listings.
           </p>

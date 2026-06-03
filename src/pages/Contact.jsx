@@ -11,7 +11,7 @@ export default function Contact() {
             {[
               { icon: Mail, label: 'hello@doob.demo' },
               { icon: Phone, label: '+91 98765 43210' },
-              { icon: MapPin, label: 'Gurugram, Haryana' },
+              { icon: MapPin, label: 'Kuwait City' },
             ].map((item) => (
               <div key={item.label} className="flex items-center gap-3 text-sm font-bold text-black/62">
                 <span className="grid h-10 w-10 place-items-center rounded-lg bg-field text-court">

@@ -13,7 +13,7 @@ export const venues = [
   {
     id: 'arcadia-court-house',
     name: 'Arcadia Court House',
-    area: 'Sector 58, Gurugram',
+    area: 'Salmiya, Kuwait City',
     distance: '1.1 km',
     price: 'From Rs 499/hr',
     basePrice: 499,
@@ -30,7 +30,7 @@ export const venues = [
   {
     id: 'greenlane-sports-park',
     name: 'Greenlane Sports Park',
-    area: 'Golf Course Road',
+    area: 'Sharq, Kuwait City',
     distance: '2.4 km',
     price: 'From Rs 799/hr',
     basePrice: 799,
@@ -47,7 +47,7 @@ export const venues = [
   {
     id: 'smashpoint-arena',
     name: 'Smashpoint Arena',
-    area: 'DLF Phase 4',
+    area: 'Hawally, Kuwait City',
     distance: '3.2 km',
     price: 'From Rs 349/hr',
     basePrice: 349,
@@ -64,7 +64,7 @@ export const venues = [
   {
     id: 'strikebox-playgrounds',
     name: 'Strikebox Playgrounds',
-    area: 'Sector 64, Gurugram',
+    area: 'Faiha, Kuwait City',
     distance: '4.9 km',
     price: 'From Rs 999/hr',
     basePrice: 999,
@@ -81,7 +81,7 @@ export const venues = [
   {
     id: 'rallyyard-club',
     name: 'RallyYard Club',
-    area: 'Sushant Lok',
+    area: 'Dasma, Kuwait City',
     distance: '1.8 km',
     price: 'From Rs 599/hr',
     basePrice: 599,
@@ -98,7 +98,7 @@ export const venues = [
   {
     id: 'netzero-cricket-labs',
     name: 'NetZero Cricket Labs',
-    area: 'Sector 43, Gurugram',
+    area: 'Jabriya, Kuwait City',
     distance: '3.8 km',
     price: 'From Rs 299/hr',
     basePrice: 299,
