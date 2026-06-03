@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Modern football turf stadium">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset=".62" stop-color="#1f3d34"/>
+      <stop offset="1" stop-color="#18735e"/>
+    </linearGradient>
+    <linearGradient id="pitch" x1="0" x2="1">
+      <stop offset="0" stop-color="#0f4d42"/>
+      <stop offset="1" stop-color="#1d8a69"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <path d="M0 430c210-92 402-138 590-138h420c210 0 410 46 600 138v126H0V430Z" fill="#171717" opacity=".7"/>
+  <path d="M168 356h1264v88H168z" fill="#d9ff5a" opacity=".18"/>
+  <path d="M0 548h1600v352H0z" fill="url(#pitch)"/>
+  <path d="M96 838h1408M186 548l-82 352M1414 548l82 352M800 548v352" stroke="#ffffff" stroke-width="10" opacity=".78"/>
+  <circle cx="800" cy="722" r="120" fill="none" stroke="#ffffff" stroke-width="10" opacity=".78"/>
+  <rect x="110" y="640" width="210" height="160" fill="none" stroke="#ffffff" stroke-width="10" opacity=".78"/>
+  <rect x="1280" y="640" width="210" height="160" fill="none" stroke="#ffffff" stroke-width="10" opacity=".78"/>
+  <path d="M240 240h1080" stroke="#ffffff" stroke-width="14" stroke-linecap="round" opacity=".16"/>
+  <path d="M250 284h1060" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity=".12"/>
+  <circle cx="350" cy="175" r="42" fill="#ffffff" opacity=".2"/>
+  <circle cx="800" cy="150" r="58" fill="#ffffff" opacity=".16"/>
+  <circle cx="1230" cy="190" r="38" fill="#ffffff" opacity=".2"/>
+</svg>

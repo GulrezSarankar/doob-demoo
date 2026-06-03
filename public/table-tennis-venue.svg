@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" role="img" aria-label="Indoor table tennis arena">
+  <defs>
+    <linearGradient id="wall" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f3f7ee"/>
+      <stop offset="1" stop-color="#dce8e2"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" x2="1">
+      <stop offset="0" stop-color="#18735e"/>
+      <stop offset="1" stop-color="#0f4d42"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="675" fill="url(#wall)"/>
+  <rect y="410" width="900" height="265" fill="url(#floor)"/>
+  <rect x="86" y="82" width="728" height="306" rx="18" fill="#ffffff" opacity=".62"/>
+  <rect x="126" y="118" width="650" height="226" rx="14" fill="#171717"/>
+  <path d="M126 334h650" stroke="#d9ff5a" stroke-width="7"/>
+  <ellipse cx="452" cy="505" rx="280" ry="56" fill="#0d342f" opacity=".22"/>
+  <path d="M190 342h520l72 150H118l72-150Z" fill="#245f7a"/>
+  <path d="M190 342h520l-72 85H262l-72-85Z" fill="#1d81a8"/>
+  <path d="M450 342v85M190 342h520M262 427h376" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+  <path d="M292 427v116M610 427v116" stroke="#171717" stroke-width="13" stroke-linecap="round"/>
+  <path d="M279 540h52M584 540h52" stroke="#171717" stroke-width="12" stroke-linecap="round"/>
+  <rect x="262" y="382" width="376" height="18" fill="#ffffff" opacity=".92"/>
+  <path d="M584 214a46 46 0 1 0 0 92 46 46 0 0 0 0-92Z" fill="#c6542f"/>
+  <path d="M614 292l72 68" stroke="#171717" stroke-width="15" stroke-linecap="round"/>
+  <circle cx="378" cy="258" r="18" fill="#ffffff"/>
+  <path d="M190 614h520" stroke="#d9ff5a" stroke-width="8" stroke-linecap="round" opacity=".85"/>
+</svg>

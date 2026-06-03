@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" role="img" aria-label="Sports venue fallback image">
+  <rect width="900" height="675" fill="#f3f7ee"/>
+  <rect x="90" y="90" width="720" height="495" rx="24" fill="#18735e"/>
+  <path d="M160 518h580M160 338h580M450 90v495" stroke="#d9ff5a" stroke-width="12" stroke-linecap="round" opacity=".9"/>
+  <circle cx="450" cy="338" r="96" fill="none" stroke="#ffffff" stroke-width="12" opacity=".9"/>
+  <rect x="248" y="216" width="404" height="248" rx="18" fill="#171717" opacity=".18"/>
+  <text x="450" y="356" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#ffffff">doob</text>
+</svg>
